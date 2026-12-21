@@ -97,7 +97,7 @@ The system aims to incorporate:
 ## 📁 Project Structure
 
 ```text
-ledgerlens-ai/
+LedgerLens AI/
 │
 ├── app/
 │   ├── main.py
